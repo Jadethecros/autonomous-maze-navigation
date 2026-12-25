@@ -1,0 +1,35 @@
+Wall-E.c
+-I ./library/libabdrive360
+-I ./library/libfdserial
+-I ./library/libping
+-I ./library/libservo
+-I ./library/libservo360
+-I ./library/libsimplei2c
+-I ./library/libsimpletext
+-I ./library/libsimpletools
+-L ./library/libabdrive360
+-L ./library/libfdserial
+-L ./library/libping
+-L ./library/libservo
+-L ./library/libservo360
+-L ./library/libsimplei2c
+-L ./library/libsimpletext
+-L ./library/libsimpletools
+config.h
+laser_scan.c
+laser_scan.h
+robot_control.c
+robot_control.h
+vl53l0x.c
+vl53l0x.h
+wlan_cmd.c
+wlan_cmd.h
+>compiler=C
+>memtype=cmm main ram compact
+>optimize=-Os
+>-m32bit-doubles
+>-fno-exceptions
+>defs::-std=c99
+>-ltiny
+>linker::-lservo -lping -lfdserial -lservo360 -labdrive360 -lsimplei2c -lsimpletext -lsimpletools
+>BOARD::ACTIVITYBOARD
