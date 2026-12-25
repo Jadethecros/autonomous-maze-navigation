@@ -2,6 +2,9 @@
 
 A university team project simulating a Mars rover mission using a **Parallax ActivityBot** (*WALL-E*). Controlled remotely from a command center without direct line of sight, the rover locates a mine (labyrinth), navigates through it under simulated communication delays, collects neodymium magnets, and returns safely to the landing zone within a 15-minute time limit.
 
+<img width="291" height="485" alt="grafik" src="https://github.com/user-attachments/assets/b42b5466-d565-4e7d-a6fa-544575384ab1" />
+
+
 ## Mission Objectives
 1. Locate the entrance to the mine (labyrinth) using delayed overhead imagery.
 2. Navigate autonomously and via remote commands inside the mine without visual contact.
