@@ -20,8 +20,8 @@ A university team project simulating a Mars rover mission using a **Parallax Act
 - **Communication:** Custom line-based TCP protocol over Wi-Fi between the command-center GUI and the rover.
 
 ## Repository Structure
-- `rover/` – Embedded Propeller C code for the ActivityBot (`Wall-E.c`, sensor & control modules)
-- `gui/` – Java command center GUI (`src/`)
+- `SIMPLE_IDE/` – Embedded Propeller C code for the ActivityBot (`Wall-E.c`, sensor & control modules)
+- `JAVA/WALL-E_J/src/` – Java command center GUI
 - `docs/` – Final project documentation (`Dokumentation_Gruppe102.pdf`)
 
 ## Tech Stack
